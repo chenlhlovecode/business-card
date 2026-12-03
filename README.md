@@ -2,6 +2,8 @@
 
 一份纯静态的个人数字名片网页。深色编辑感版式、可翻转的 3D 名片、实时上海时间，以及复制邮箱、下载 vCard、分享等小功能。
 
+**在线预览**：[chenlhlovecode.github.io/business-card](https://chenlhlovecode.github.io/business-card/)
+
 ![桌面端预览](preview.jpg)
 
 ## 打开方式
