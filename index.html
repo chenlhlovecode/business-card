@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0e0b" />
+  <meta name="description" content="林知远 — 品牌设计师与创意开发者。以克制而准确的视觉语言，为品牌构建有辨识度的数字体验。" />
+  <meta property="og:title" content="林知远 — Brand Designer & Creative Developer" />
+  <meta property="og:description" content="一份会翻转的数字名片。品牌设计 · 数字体验 · 创意开发。" />
+  <meta property="og:type" content="website" />
+  <title>林知远 — Brand Designer &amp; Creative Developer</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c9ff5f'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='27' font-weight='700' text-anchor='middle' fill='%230b0e0b'%3ELZ%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"><span></span></div>
+
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="#top" aria-label="林知远，回到首页">
+      <span class="brand-mark">LZ</span>
+      <span class="brand-reg">®</span>
+    </a>
+
+    <nav class="site-nav" aria-label="主导航">
+      <a href="#about"><span>01</span>关于</a>
+      <a href="#work"><span>02</span>项目</a>
+      <a href="#contact"><span>03</span>联系</a>
+    </nav>
+
+    <div class="header-meta">
+      <span class="availability"><i aria-hidden="true"></i>开放合作</span>
+      <span class="clock" id="clock">SHANGHAI · 19:44</span>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ── HERO ───────────────────────────────────────── -->
+    <section class="hero" id="top">
+      <div class="ambient ambient-a" aria-hidden="true"></div>
+      <div class="ambient ambient-b" aria-hidden="true"></div>
+      <div class="hero-grid-lines" aria-hidden="true"></div>
+
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow hero-in hero-in-1">
+            <span class="eyebrow-line"></span>
+            数字名片 / DIGITAL CARD — NO. 026
+          </p>
+
+          <h1 class="hero-name" aria-label="林知远，Lin Zhiyuan">
+            <span class="name-cn" aria-hidden="true">
+              <span>林</span><span>知</span><span>远</span>
+            </span>
+            <span class="name-en" aria-hidden="true">LIN <em>ZHIYUAN</em></span>
+          </h1>
+
+          <p class="hero-role hero-in hero-in-2">
+            Brand Designer<br class="role-br" />
+            <span>&amp;</span> Creative Developer
+          </p>
+
+          <p class="hero-intro hero-in hero-in-3">
+            游走于品牌策略、视觉与代码之间。<br />
+            相信克制的表达，也相信恰到好处的惊喜。
+          </p>
+
+          <div class="hero-actions hero-in hero-in-4">
+            <button class="btn btn-primary magnetic" type="button" data-copy-email>
+              <span class="btn-label">复制邮箱</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="8" y="8" width="11" height="11" rx="1.5"></rect>
+                <path d="M16 8V6.5A1.5 1.5 0 0 0 14.5 5h-9A1.5 1.5 0 0 0 4 6.5v9A1.5 1.5 0 0 0 5.5 17H8"></path>
+              </svg>
+            </button>
+            <button class="btn btn-ghost magnetic" type="button" data-save>
+              <span class="btn-label">保存名片</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 3v12"></path>
+                <path d="m7 10 5 5 5-5"></path>
+                <path d="M5 21h14"></path>
+              </svg>
+            </button>
+          </div>
+
+          <div class="hero-bottom hero-in hero-in-5">
+            <ul class="socials" aria-label="社交媒体">
+              <li><a href="https://www.behance.net/linzhiyuan" target="_blank" rel="noreferrer">Behance</a></li>
+              <li><a href="https://dribbble.com/linzhiyuan" target="_blank" rel="noreferrer">Dribbble</a></li>
+              <li><a href="https://www.instagram.com/linzhiyuan" target="_blank" rel="noreferrer">Instagram</a></li>
+            </ul>
+            <span class="based">BASED IN SHANGHAI <span aria-hidden="true">↗</span></span>
+          </div>
+        </div>
+
+        <div class="hero-card hero-in hero-in-card">
+          <div class="card-stage" id="cardStage">
+            <div class="card-aura" aria-hidden="true"></div>
+
+            <div class="card-tilt" id="cardTilt">
+              <article class="card" id="businessCard" aria-label="林知远的数字名片，点击翻转按钮查看联系方式">
+                <!-- FRONT -->
+                <div class="card-face card-front">
+                  <div class="card-front-pattern" aria-hidden="true"></div>
+                  <div class="card-top">
+                    <span class="card-brand">LIN ZHIYUAN<sup>®</sup></span>
+                    <span class="card-year">©2026</span>
+                  </div>
+
+                  <div class="card-orbit" aria-hidden="true">
+                    <svg class="orbit-svg" viewBox="0 0 320 320" role="presentation">
+                      <g class="orbit-ring orbit-ring-a">
+                        <ellipse cx="160" cy="160" rx="119" ry="50" transform="rotate(-28 160 160)"></ellipse>
+                      </g>
+                      <g class="orbit-ring orbit-ring-b">
+                        <ellipse cx="160" cy="160" rx="119" ry="50" transform="rotate(34 160 160)"></ellipse>
+                      </g>
+                      <g class="orbit-ring orbit-ring-c">
+                        <circle cx="160" cy="160" r="117"></circle>
+                      </g>
+                      <circle class="orbit-dot dot-a" cx="55" cy="105" r="4.5"></circle>
+                      <circle class="orbit-dot dot-b" cx="275" cy="208" r="4.5"></circle>
+                      <circle class="orbit-dot dot-c" cx="160" cy="43" r="3"></circle>
+                    </svg>
+                    <span class="orbit-word orbit-word-top">DESIGN</span>
+                    <span class="orbit-word orbit-word-bottom">CODE</span>
+                    <span class="orbit-monogram">LZ</span>
+                  </div>
+
+                  <div class="card-front-bottom">
+                    <p class="card-kicker">BRAND / DIGITAL / DIRECTION</p>
+                    <h2 class="card-name">林知远</h2>
+                    <p class="card-role">品牌设计师 · 创意开发者</p>
+                  </div>
+
+                  <span class="card-chip" aria-hidden="true">
+                    <svg viewBox="0 0 28 28">
+                      <rect x="1" y="7" width="26" height="14" rx="3"></rect>
+                      <path d="M6 11h6M6 15h10M18 11h4"></path>
+                    </svg>
+                  </span>
+                  <span class="card-serial">NO. 026 — SH / CN</span>
+                </div>
+
+                <!-- BACK -->
+                <div class="card-face card-back">
+                  <div class="card-back-glow" aria-hidden="true"></div>
+                  <div class="card-back-orbit" aria-hidden="true">
+                    <svg viewBox="0 0 300 300">
+                      <circle cx="150" cy="150" r="104"></circle>
+                      <ellipse cx="150" cy="150" rx="104" ry="43" transform="rotate(-28 150 150)"></ellipse>
+                      <ellipse cx="150" cy="150" rx="104" ry="43" transform="rotate(32 150 150)"></ellipse>
+                      <circle class="back-orbit-dot" cx="60" cy="93" r="3"></circle>
+                    </svg>
+                    <span>EST. 2018 — SHANGHAI</span>
+                  </div>
+                  <div class="card-top">
+                    <span class="card-brand">LET'S CONNECT<sup>↗</sup></span>
+                    <span class="card-year">LIN.®</span>
+                  </div>
+
+                  <div class="card-back-title">
+                    <span>HELLO,</span>
+                    <em>stranger.</em>
+                  </div>
+
+                  <div class="contact-list">
+                    <div class="contact-row">
+                      <span class="contact-label">EMAIL</span>
+                      <a href="mailto:hello@linzhiyuan.design">hello@linzhiyuan.design</a>
+                      <button class="icon-btn" type="button" data-copy-email aria-label="复制邮箱地址">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                          <rect x="8" y="8" width="11" height="11" rx="1.5"></rect>
+                          <path d="M16 8V6.5A1.5 1.5 0 0 0 14.5 5h-9A1.5 1.5 0 0 0 4 6.5v9A1.5 1.5 0 0 0 5.5 17H8"></path>
+                        </svg>
+                      </button>
+                    </div>
+                    <div class="contact-row">
+                      <span class="contact-label">PHONE</span>
+                      <a href="tel:+8613800006666">+86 138 0000 6666</a>
+                    </div>
+                    <div class="contact-row">
+                      <span class="contact-label">WEB</span>
+                      <a href="https://linzhiyuan.design" target="_blank" rel="noreferrer">linzhiyuan.design</a>
+                    </div>
+                    <div class="contact-row">
+                      <span class="contact-label">SOCIAL</span>
+                      <a href="https://www.instagram.com/linzhiyuan" target="_blank" rel="noreferrer">@linzhiyuan</a>
+                    </div>
+                  </div>
+
+                  <div class="card-back-actions">
+                    <button class="card-action" type="button" data-save>
+                      保存到通讯录
+                      <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M12 3v12"></path><path d="m7 10 5 5 5-5"></path><path d="M5 21h14"></path>
+                      </svg>
+                    </button>
+                    <button class="card-action card-action-ghost" type="button" data-share>
+                      分享名片
+                      <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="18" cy="5" r="2.5"></circle><circle cx="6" cy="12" r="2.5"></circle><circle cx="18" cy="19" r="2.5"></circle>
+                        <path d="m8.3 10.8 7.4-4.3M8.3 13.2l7.4 4.3"></path>
+                      </svg>
+                    </button>
+                  </div>
+
+                  <div class="card-back-foot">
+                    <span>SHANGHAI · CHINA</span>
+                    <span class="nfc">
+                      <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M6 9a9 9 0 0 0 0 6M9.5 6.5a13 13 0 0 0 0 11M13 4a17 17 0 0 0 0 16"></path>
+                      </svg>
+                      TAP TO CONNECT
+                    </span>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="card-controls">
+              <button class="flip-btn" id="flipCard" type="button" aria-pressed="false">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M20 11a8 8 0 1 0-2.3 6.7"></path>
+                  <path d="M20 4v7h-7"></path>
+                </svg>
+                <span class="flip-label">翻转名片</span>
+              </button>
+              <span class="card-hint">移动鼠标倾斜 · 点击翻转</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-foot">
+        <a class="scroll-cue" href="#about" aria-label="向下滚动，了解更多">
+          <span class="scroll-line" aria-hidden="true"><i></i></span>
+          向下探索 / SCROLL
+        </a>
+        <p class="hero-note">独立设计师 · 接受全球远程合作</p>
+      </div>
+    </section>
+
+    <!-- ── TICKER ─────────────────────────────────────── -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>BRAND IDENTITY</span><i>✦</i>
+        <span>DIGITAL EXPERIENCE</span><i>✦</i>
+        <span>ART DIRECTION</span><i>✦</i>
+        <span>CREATIVE DEVELOPMENT</span><i>✦</i>
+        <span>BRAND IDENTITY</span><i>✦</i>
+        <span>DIGITAL EXPERIENCE</span><i>✦</i>
+        <span>ART DIRECTION</span><i>✦</i>
+        <span>CREATIVE DEVELOPMENT</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ── ABOUT ──────────────────────────────────────── -->
+    <section class="section about" id="about">
+      <div class="section-head" data-reveal>
+        <span class="section-index">01 / ABOUT</span>
+        <span class="section-rule" aria-hidden="true"></span>
+        <span class="section-note">少即是多，但不止于少。</span>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-lead" data-reveal>
+          <h2>
+            把复杂留给自己，<br />
+            把<span class="serif-accent">简单与惊喜</span><br />
+            留给用户。
+          </h2>
+        </div>
+
+        <div class="about-side" data-reveal>
+          <p class="about-copy">
+            你好，我是知远。一名常驻上海的品牌设计师与创意开发者。
+            过去八年，我与科技、生活方式与文化领域的团队并肩工作，
+            把模糊的想法，变成清晰、有温度、能被记住的品牌体验。
+          </p>
+          <p class="about-copy about-copy-muted">
+            我始终在策略与直觉之间寻找平衡：用研究建立秩序，
+            用排版与动效制造情绪，用代码让一切真实发生。
+          </p>
+
+          <div class="stats">
+            <div class="stat">
+              <span class="stat-num">08<sup>+</sup></span>
+              <span class="stat-label">年设计经验<br />YEARS</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">42<sup>+</sup></span>
+              <span class="stat-label">品牌项目<br />PROJECTS</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">12</span>
+              <span class="stat-label">设计奖项<br />AWARDS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-facts" data-reveal>
+        <div class="fact">
+          <span class="fact-index">A.</span>
+          <span class="fact-title">策略先行</span>
+          <span class="fact-desc">每一个好看的答案，都从一个准确的问题开始。</span>
+        </div>
+        <div class="fact">
+          <span class="fact-index">B.</span>
+          <span class="fact-title">细节成瘾</span>
+          <span class="fact-desc">关注 1px 的偏差，也关注第 100 次点击的体验。</span>
+        </div>
+        <div class="fact">
+          <span class="fact-index">C.</span>
+          <span class="fact-title">并肩创作</span>
+          <span class="fact-desc">好的合作不是交付，而是彼此把标准抬高一点。</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── WORK ───────────────────────────────────────── -->
+    <section class="section work" id="work">
+      <div class="section-head" data-reveal>
+        <span class="section-index">02 / SELECTED WORK</span>
+        <span class="section-rule" aria-hidden="true"></span>
+        <span class="section-note">近期的三件小事。</span>
+      </div>
+
+      <div class="work-grid">
+        <a class="project project-mori" href="#contact" data-reveal aria-label="森野茶事品牌项目，前往联系">
+          <div class="project-art">
+            <span class="art-no">01</span>
+            <span class="art-tag">IDENTITY / PACKAGING</span>
+            <span class="mori-ring" aria-hidden="true"></span>
+            <span class="mori-char" aria-hidden="true">森</span>
+            <span class="mori-seal" aria-hidden="true">森野</span>
+            <span class="mori-caption" aria-hidden="true">MORI TEA — EST. 2018</span>
+            <span class="project-cta" aria-hidden="true">查看项目 <i>↗</i></span>
+          </div>
+          <div class="project-info">
+            <div>
+              <h3>森野茶事 <span>MORI TEA</span></h3>
+              <p>品牌重塑 · 包装系统</p>
+            </div>
+            <span class="project-year">2025</span>
+          </div>
+        </a>
+
+        <a class="project project-orbit" href="#contact" data-reveal aria-label="轨道音乐节视觉项目，前往联系">
+          <div class="project-art">
+            <span class="art-no">02</span>
+            <span class="art-tag">CAMPAIGN / DIGITAL</span>
+            <span class="orbit-art-ring ring-1" aria-hidden="true"></span>
+            <span class="orbit-art-ring ring-2" aria-hidden="true"></span>
+            <span class="orbit-art-ring ring-3" aria-hidden="true"></span>
+            <span class="orbit-art-word" aria-hidden="true">ORBIT</span>
+            <span class="orbit-art-sub" aria-hidden="true">SOUND / SPACE / 2025</span>
+            <span class="orbit-art-dot" aria-hidden="true"></span>
+            <span class="project-cta" aria-hidden="true">查看项目 <i>↗</i></span>
+          </div>
+          <div class="project-info">
+            <div>
+              <h3>轨道音乐节 <span>ORBIT FEST</span></h3>
+              <p>视觉系统 · 数字体验</p>
+            </div>
+            <span class="project-year">2025</span>
+          </div>
+        </a>
+
+        <a class="project project-fold" href="#contact" data-reveal aria-label="折页计划出版物项目，前往联系">
+          <div class="project-art">
+            <span class="art-no">03</span>
+            <span class="art-tag">EDITORIAL / DIRECTION</span>
+            <span class="fold-sheet sheet-a" aria-hidden="true"></span>
+            <span class="fold-sheet sheet-b" aria-hidden="true"></span>
+            <span class="fold-sheet sheet-c" aria-hidden="true"></span>
+            <span class="fold-word" aria-hidden="true">FOLD</span>
+            <span class="fold-sub" aria-hidden="true">PAPER / FORM / 2024</span>
+            <span class="project-cta" aria-hidden="true">查看项目 <i>↗</i></span>
+          </div>
+          <div class="project-info">
+            <div>
+              <h3>折页计划 <span>FOLD PAPER</span></h3>
+              <p>艺术指导 · 出版物设计</p>
+            </div>
+            <span class="project-year">2024</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ── CONTACT ────────────────────────────────────── -->
+    <section class="contact" id="contact">
+      <div class="contact-inner">
+        <div class="section-head section-head-dark" data-reveal>
+          <span class="section-index">03 / CONTACT</span>
+          <span class="section-rule" aria-hidden="true"></span>
+          <span class="section-note">现在，轮到你了。</span>
+        </div>
+
+        <div class="contact-main">
+          <p class="contact-kicker" data-reveal>有一个想法，或者只是想说声嗨？</p>
+          <h2 class="contact-title" data-reveal>
+            一起把它<br />
+            <em>做出来。</em>
+          </h2>
+
+          <a class="contact-email" href="mailto:hello@linzhiyuan.design" data-reveal>
+            <span>hello@linzhiyuan.design</span>
+            <span class="contact-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <div class="contact-details" data-reveal>
+          <div class="contact-detail">
+            <span class="detail-label">CALL / WECHAT</span>
+            <a href="tel:+8613800006666">+86 138 0000 6666</a>
+          </div>
+          <div class="contact-detail">
+            <span class="detail-label">STUDIO</span>
+            <span>上海市徐汇区 · 衡山路</span>
+          </div>
+          <div class="contact-detail">
+            <span class="detail-label">ELSEWHERE</span>
+            <div class="detail-links">
+              <a href="https://www.behance.net/linzhiyuan" target="_blank" rel="noreferrer">Behance ↗</a>
+              <a href="https://dribbble.com/linzhiyuan" target="_blank" rel="noreferrer">Dribbble ↗</a>
+              <a href="https://www.instagram.com/linzhiyuan" target="_blank" rel="noreferrer">Instagram ↗</a>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <span class="detail-label">AVAILABILITY</span>
+            <span class="detail-status"><i aria-hidden="true"></i>2026 Q1 · 接受新项目</span>
+          </div>
+        </div>
+
+        <footer class="site-footer">
+          <span>© 2026 LIN ZHIYUAN. ALL RIGHTS RESERVED.</span>
+          <span class="footer-mid">DESIGNED WITH INTENT · BUILT WITH CARE</span>
+          <a href="#top">回到顶部 <span aria-hidden="true">↑</span></a>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
